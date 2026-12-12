@@ -1,0 +1,42 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "US SEC EDGAR Company Intelligence",
+            "transformation": {
+                "fields": [
+                    "ticker",
+                    "cik",
+                    "companyName",
+                    "sicDescription",
+                    "financials.revenueBillionUsd",
+                    "financials.netIncomeBillionUsd",
+                    "financials.cashBillionUsd",
+                    "financials.epsDilutedUsd",
+                    "insiderActivity.form4CountLast90Days",
+                    "latestFiling.form",
+                    "latestFiling.filingDate",
+                    "aiSummaryEn"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "ticker": { "label": "Ticker", "format": "text" },
+                    "cik": { "label": "CIK", "format": "text" },
+                    "companyName": { "label": "Company", "format": "text" },
+                    "sicDescription": { "label": "Industry (SIC)", "format": "text" },
+                    "financials.revenueBillionUsd": { "label": "Revenue ($B)", "format": "number" },
+                    "financials.netIncomeBillionUsd": { "label": "Net Income ($B)", "format": "number" },
+                    "financials.cashBillionUsd": { "label": "Cash ($B)", "format": "number" },
+                    "financials.epsDilutedUsd": { "label": "EPS ($)", "format": "number" },
+                    "insiderActivity.form4CountLast90Days": { "label": "Form 4 (90d)", "format": "number" },
+                    "latestFiling.form": { "label": "Latest Form", "format": "text" },
+                    "latestFiling.filingDate": { "label": "Filed Date", "format": "text" },
+                    "aiSummaryEn": { "label": "AI Briefing (EN)", "format": "text" }
+                }
+            }
+        }
+    }
+}

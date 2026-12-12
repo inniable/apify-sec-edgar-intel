@@ -1,0 +1,16 @@
+{
+    "name": "us-sec-edgar-filings-insider-intel",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Real-time English JSON intelligence from official US SEC EDGAR APIs: recent 8-K, 10-K, 10-Q, and Form 4 insider trading filings, official XBRL financials (Revenue, Net Income, Cash, Assets, EPS), and AI-ready summaries for MCP & autonomous agents.",
+    "main": "src/main.js",
+    "scripts": {
+        "start": "node src/main.js"
+    },
+    "dependencies": {
+        "apify": "^3.2.6"
+    },
+    "engines": {
+        "node": ">=20.0.0"
+    }
+}

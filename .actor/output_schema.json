@@ -1,0 +1,11 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "US SEC EDGAR Filings & Insider Trade Intel Output",
+    "properties": {
+        "companies": {
+            "type": "string",
+            "title": "SEC EDGAR Company Intelligence Dataset",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}

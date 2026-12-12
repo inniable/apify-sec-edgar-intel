@@ -1,0 +1,53 @@
+{
+    "title": "US SEC EDGAR Filings & Insider Trade Intel Input",
+    "description": "Enter US stock tickers (e.g., NVDA, AAPL, TSLA, MSFT, PLTR) or 10-digit SEC CIK numbers to retrieve official SEC EDGAR filings, Form 4 insider trading activity, and XBRL financials in structured JSON.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "tickers": {
+            "title": "US Stock Tickers or CIK Numbers",
+            "type": "array",
+            "description": "List of US public company ticker symbols (e.g., 'NVDA', 'AAPL', 'TSLA', 'PLTR') or SEC CIK numbers.",
+            "editor": "stringList",
+            "default": [
+                "NVDA",
+                "AAPL",
+                "TSLA"
+            ],
+            "prefill": [
+                "NVDA",
+                "AAPL",
+                "TSLA"
+            ]
+        },
+        "formTypes": {
+            "title": "SEC Form Types to Include",
+            "type": "array",
+            "description": "SEC filing form types to extract (e.g., '8-K' material events, '10-K' annual report, '10-Q' quarterly report, '4' insider trading, 'S-1', '13F-HR').",
+            "editor": "stringList",
+            "default": [
+                "8-K",
+                "10-K",
+                "10-Q",
+                "4"
+            ]
+        },
+        "maxFilingsPerCompany": {
+            "title": "Max Recent Filings per Company",
+            "type": "integer",
+            "description": "Maximum number of matching recent SEC filings to return per company.",
+            "default": 15,
+            "minimum": 1,
+            "maximum": 50
+        },
+        "includeFinancials": {
+            "title": "Include Official SEC XBRL Financials",
+            "type": "boolean",
+            "description": "Fetch latest reported Revenue, Net Income, Cash, Total Assets, Total Liabilities, Equity, and Diluted EPS from official SEC XBRL companyfacts.",
+            "default": true
+        }
+    },
+    "required": [
+        "tickers"
+    ]
+}

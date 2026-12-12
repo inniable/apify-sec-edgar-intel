@@ -1,0 +1,16 @@
+{
+    "actorSpecification": 1,
+    "name": "us-sec-edgar-filings-insider-intel",
+    "title": "US SEC EDGAR Filings, Financials & Insider Trade Intel (MCP)",
+    "description": "Official US SEC EDGAR structured JSON intelligence for 10,000+ US public companies: latest 8-K, 10-K, 10-Q & Form 4 insider trading filings, official XBRL core financials (Revenue, Net Income, Cash, Assets, EPS), and AI-ready briefings for MCP & equity research agents.",
+    "version": "1.0",
+    "meta": {
+        "templateId": "js-start"
+    },
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}
